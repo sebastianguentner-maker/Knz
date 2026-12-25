@@ -1,0 +1,15 @@
+# Handgeprüfte Wörter mit 2 und 3 Buchstaben (nur diese kommen in die Liste).
+ab ah am an aß Bö da du eh Ei er es he im in ja je ob oh so tu uh um Ur wo zu äh öd öl üb Aal
+Aas Abo Abt ach aha Ahn Akt Alb Alk all Alm Alp als alt Amt arg Arm Art Ass Ast Aue auf aus Axt
+aßt Bad Bar bat Bau bei Beo bin bis Bit Boa Bob bog Bon Bot Box Bub Bug Bus Bär Böe bös Cup das
+dem den der des Dip dir Dom Duo Dur Eck Ehe ehr Eid eil ein Eis Elf Emu eng Erz Eta fad Fan Fax
+Fee Fez fit fix Fug Fuß Fön füg für gab Gag gar Gas Gau geh Gel Gen gib Gin Gnu Gut gäb gär Gör
+hab Hai hat hau her Heu hey hie hin Hit hob Hof hol Hub Huf hui Hut hör ich ihm ihn ihr ins Ion
+Ire irr iss ist Jak Jet Job Jod Jus Jux jäh Kai kam Kap kau Kit Kob Koi Kot Kuh Kur käu Kür Lab
+lag lau lax Lee leg Lei Lid Lob log Lok Los Lot lud Lug lös löt mag Mai Mal man mau mir mit Mix
+Moa Mob Mod Mol Mop Mus Mut mäh nah nee neu nie nun nur Nut näh Ode oft Ohm Ohr Oma Omi Opa Opi
+Ort Pad Pak Pan Pep per Phi Pik Pin Pol Pop pro Psi pst Pub pur put Rad Rah ran Rap rar Rat rau
+Reh Ren Rho roh Rot Ruf ruh Rum Ruß rät rüg sag sah Sau saß sei Set Sex sie Ski Sog Sud säe säg
+sät Süd süß Tag Tal Tat Tau Tee Tic Tod Ton Tor tot tue tun tut Typ tön töt Tür Ufo Uhr Uhu Ulk
+Uni uns vom von vor Wal war was Web Weg weh wem wen wer wie wir wog Wok wow Yak Yen Yin Zar Zeh
+Zen zog Zoo Zug zum zur zäh Äon Ära Öde Öhr Öle ölt Öre Öse übe übt
